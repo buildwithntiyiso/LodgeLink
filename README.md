@@ -102,23 +102,25 @@ The application uses Windows Authentication to connect to SQL Server.
 The connection string is configured in `App.config`. Update the server name if your SQL Server instance uses a different configuration.
 ## Application Screenshots
 
+## Application Screenshots
+
 ### Dashboard
-![LodgeLink Dashboard](Screenshots/Dashboard.png)
+![Dashboard](LodgeLink/Screenshots/Dashboard.png)
 
 ### Guest Management
-![Guest Management](Screenshots/Guests.png)
+![Guest Management](LodgeLink/Screenshots/Guest.png)
 
 ### Room Management
-![Room Management](Screenshots/Rooms.png)
+![Room Management](LodgeLink/Screenshots/Rooms.png)
 
 ### Booking Management
-![Booking Management](Screenshots/Bookings.png)
+![Booking Management](LodgeLink/Screenshots/Bookings.png)
 
-### Payment Management
-![Payment Management](Screenshots/Payments.png)
+### Payments
+![Payments](LodgeLink/Screenshots/Payments.png)
 
 ### Reports
-![LodgeLink Reports](Screenshots/Reports.png)
+![Reports](LodgeLink/Screenshots/Reports.png)
 
 ## Project Structure
 
